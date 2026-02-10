@@ -13,7 +13,7 @@ const outputElem = document.getElementById("output");
 
 function update_ui() {
     gameElem.textContent = guessedWord.join(" ");
-    attemptElem.textContent = `Attempts left: ${attempts}`;
+    attemptElem.textContent = "Attempts left: " + attempts;
 }
 
 update_ui()
@@ -41,10 +41,10 @@ function make_guess() {
 update_ui()
 
     if (!(guessedWord.includes("_"))) {
-        outputElem.textContent = `Good job! You guessed the word: ${word}`;
+        outputElem.textContent = "Good job! You guessed the word: " + word;
         buttonElem.disabled = true;
     } else if (attempts == 0) {
-        outputElem.textContent = `You've run out of attempts! The word was: ${word}`;
+        outputElem.textContent = "You've run out of attempts! The word was: " + word;
         buttonElem.disabled = true;
     }
 }
