@@ -1,0 +1,51 @@
+body {
+    background-color: lavenderblush;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+h1 {
+    font-size: 70px;
+}
+
+#game {
+    text-align: center;
+    font-size: 50px;
+}
+#attempts {
+    text-align: center;
+    margin-top: 10px;
+    font-size: 40px;
+}
+
+#guessInput {
+    font-size: 18px;
+    width: 200px;
+    height: 30px;
+}
+
+.guessContainer {
+    margin-top: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#guessBtn {
+    height: 35px;
+    margin-left: 10px;
+}
+
+@media (max-width: 700px){
+    h1 {
+        font-size: 300%;
+    }
+}
+
+#output {
+    margin-top: 20px;
+    text-align: center;
+    font-size: 30px;
+}
